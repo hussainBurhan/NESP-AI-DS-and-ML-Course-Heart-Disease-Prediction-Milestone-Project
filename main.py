@@ -14,6 +14,8 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.model_selection import train_test_split, cross_val_score, RandomizedSearchCV, GridSearchCV
 from sklearn.metrics import confusion_matrix, classification_report, precision_score, accuracy_score, recall_score, f1_score, RocCurveDisplay
 
+import utils.transport
+import utils.session
 # Read the dataset
 df = pd.read_csv('heart.csv')
 
